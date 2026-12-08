@@ -1,0 +1,45 @@
+# The List
+## Projects
+- Workflow
+    - Codify and Consolidate: One thing I liked about KodOS is that my workflow was more or less contained in a single plugin. Variable were easy to isolate. I could create a frozen release for other projects to use while working in the live directory. I'd like a similar for environment for a goal-based workflow to replace KodOS' gate-based flow.
+    - Brownfield vs. Greenfield: I want to have separate workflows for starting a new project and taking on an existing project.
+    - Improve: I want a user-friendly console that lets me see all of my agents at once. My agent-roster console is a decent start, but it needs a lot of improvements in functionality. When an agent has open questions for me, I want them visible in a single location. I don't want to have to ask my agent to repeat the question or scroll up in the chat until I find it. All of my active agents and all of their open questions should be accessible from the console. 
+- Ensemble
+    - Continue to improve: I want my orchestrator agents to be able to invoke subagents with whichever backend is best suited to the task. Regardless of type, I want an agent to have access to the tools they'll need to accomplish the task or fail loud if they don't. Focus on Codex, Claude Code, and Antigravity backends for now.
+    - Per-harness adapters: I'd like to be more object-oriented in our approach. I don't want my orchestrators to have to use different language when invoking different harnesses. The opportunity for error is too great. I'd like each agent-type to have its own adapter object. The orchestrator uses the same language to instruct a Claude builder as a Codex builder, and the adapter adds the specific instructions necessary for each harness.
+    - Role manifest: When I started this project (agent-roster), the role manifest was intended to be a prominent feature. It has taken a clear back seat to subagent invocation in the last few months, and I'd like to bring it back to the forefront. The ability to give researchers or builders specific instructions that apply project-wide, e.g., "only return results that comply with X" or "must use Python 3.10 for implementation", seems like it would be very useful.  
+- Folio
+    - Take stock: I don't remember exactly where we left this project. I'll need an update on which agent harnesses are capable of saving and retrieving memories and whether or not they access the KB without being specifically directed to do so.
+- Second Brain (working title)
+    - New project: I talked with a contact from Gauntlet (Byron McKay, his name will probably come up again) who recommended this. The idea is to be able to quickly and accurately evaluate a brownfield project and save relevant data and insights in an easily-searchable 'second brain'. 
+    - Stretch goal: I'd like to extend this functionality to go beyond brownfield git repos. I'd like to be able to create a second brain for *anything*. 
+        - Ingest a novel, extract important themes, and create a second brain.
+        - Read supreme court decisions and create a second brain with relevant information.
+        - Research a topic using certain archives and knowledge bases and create a second brain.
+        - etc.
+    - Project name: My first thought is 'Eidos' for its relation to eidetic memory. I like it but I don't love it. There's opportunity for misspelling and having 'os' in the name might imply to some that it's a type of operating system. 
+-Digestif 
+    - I need to review the current state of the project and evaluate the recent digests. I really want to get this operational.
+    - I want to create a cancer-related KB for my mom that her digests can add to and modify as necessary.
+
+## Priority Tasks
+- Coding Interview Prep: When January rolls around, I'm hoping to land some interviews for a new job. In those interviews, I need to be able to show that I'm more than just a vibe coder. 
+    - Python/TypeScript course: Has been created, I haven't started it yet.
+    - Systems Design: Byron sent me an agent skill to help me learn more about systems design. I need to install and start using it.
+        - Side note: Let's look at the shape of this skill and see if we can use it as a template for helping me learn in other areas.
+- Demos: I want interactive demos for at least 3 projects that I can show to other engineers.
+    - Ensemble
+        - I'd like to run two agents side-by-side. "Research x and bring me a report" or something equally straightforward. One agent uses Ensemble and the other doesn't. The one that does (hopefully) returns more accurate results.
+        - This demo should be runnable from a web page with two output text boxes on the screen at the same time so the user can do a side-by-side read of the two.
+        - The demo should use a frontier model to evaluate the accuracy of the two outputs. 
+    - Folio
+        - I want a similar side-by-side setup as the Ensemble demo. Both agents have access to markdown memories, but one has Folio and the other doesn't.
+        - We'll set up a scenario in which an agent with its built-in memory harness doesn't perform as well as the agent who uses Folio's graph/cosine similarity/OKF markdown memory harness. 
+        - We'll then show that an agents can use memories across projects with the implication being that when one agent gets smarter, they all do. 
+        - Maybe we could show how being OKF compliant allows us to import memories from 3rd parties?
+    - Third Demo
+        - Of the projects listed in the previous section, I think the second brain project would be most impressive to other engineers. I don't have any ideas for a second-brain demo yet. 
+        - Digestif could also make for a good demo. Showing that a single project is capable of creating useful digests across multiple fields would look pretty good.
+        - If we get my observability console working the way I describe under "Workflow", that would make for a good demo too.
+- Presentations: I'm differentiating between a "presentation" that I can give in front of a group of non-engineers and a "demo" like the ones described above.
+    - While demos should be straightforward and engineer-facing, I want my presentations to be sleek and easily accessible. When I say "sleek", I mean 
